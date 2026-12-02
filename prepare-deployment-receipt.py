@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
 """Prepare a public receipt only after verifying the current Demo deployment.
 
 Run under the existing exclusive deployment lock from a clean, merged Demo main

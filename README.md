@@ -10,6 +10,12 @@ Static inputs produced directly from a Native export retain the v1 Native manife
 
 Platform source is available at [ExhibitOS/platform](https://github.com/ExhibitOS/platform) under AGPL-3.0-or-later. The build carries through the pinned publication rights records and generated third-party notices. Those records govern the individual assets.
 
+## License scope for a later release
+
+The project-owned source scripts and documentation at the root of this repository are prepared for Apache-2.0 under [LICENSE](LICENSE), beginning with a separately identified future release. The release identity has not yet been selected. Earlier releases, deployed outputs, tags and archives retain their original terms. The prior repository license text is preserved in [LICENSES/AGPL-3.0.txt](LICENSES/AGPL-3.0.txt).
+
+The `reference-static/` directory contains retained output, including compiled Viewer and third-party components; this change does not relicense those files. The currently locked Platform Viewer remains governed by its pinned source and distribution notices, including AGPL-3.0-or-later. Publication media, artwork, audio, furnishings, fonts and other third-party material retain their own rights and notices. A future compiled Viewer or other bundle requires a separate source, dependency and notice review before its terms are stated. The existing lock, reference inputs and deployment are unchanged.
+
 ## Cloudflare non-production preview
 
 Delivery configures the approved isolated Worker before running these commands. Use the dedicated `DEMO_PREVIEW_NAME=verify-ba66d909`, its corresponding `DEMO_PREVIEW_WORKER` named `exhibitos-<preview name>-preview`, the existing parent's immutable `DEMO_PREVIEW_WORKER_ID`, and `CLOUDFLARE_ACCOUNT_ID`. Supply the approved `CLOUDFLARE_API_TOKEN` through provider secrets for the preview command. If the provider exposes the secret to both phases, unset it in the build shell before running npm or the build. The Worker must have an approved preview URL and scope, with no production routes or bindings.
